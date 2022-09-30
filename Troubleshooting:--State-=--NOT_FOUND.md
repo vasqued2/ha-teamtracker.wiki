@@ -3,7 +3,7 @@ The state can be NOT_FOUND for multiple reasons.
 
 | Reason | Frequency | Explanation | Corrective Action |
 | --- | --- | --- | --- |
-| Upcoming game not available from API | Most Common | Depending on the sport/league, the ESPN API may only return games scheduled 1-2 days into the future.  This is most common for sports with mid-week games.  It is possible everything is set up correctly and the API is simply not returning information on the desired game because it is too far in the future.  For some sports, the game will not be loaded until 24 hours or less before the game.  | Wait until closer to game day. |
+| Upcoming game not yet available from API | Most Common | Depending on the sport/league, the ESPN API may only return games scheduled 1-2 days into the future.  This is most common for sports with mid-week games.  It is possible everything is set up correctly and the API is simply not returning information on the desired game because it is too far in the future.  For some sports, the game will not be loaded until 24 hours or less before the game.  | Wait until closer to game day. |
 | Incorrect team abbreviation | Common | An incorrect abbreviation is used for a team | Correct the team abbreviation |
 | Incorrect league abbreviation | Occasionally |  An incorrect abbreviation is used for a league when setting up in YAML | Correct the league abbreviation |
 | Incorrect sport specified | Rare | An incorrect sport is specified when setting up a custom API | Correct the sport |
