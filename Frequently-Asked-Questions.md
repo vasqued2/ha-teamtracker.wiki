@@ -17,3 +17,9 @@ The integration supports games between two competitors.  Events with multiple co
 It might, but I haven't tested them to confirm.
 
 The integration supports games between two competitors. As long as an ESPN API exists, it should be possible to set up a Custom API configuration to call it. There may be sport-specific variances that cause it to fail.  If you run into problems, please report them in the Issues section.
+
+**Why is my homeassistant_v2.db file growing since I started using the teamtracker integration?**
+
+By default, Home Assistant saves the prior states of sensors for 10 days.  Because the team_tracker sensor updates every 10 seconds while a game in going on, all of these updates are saved.  This can cause the database to grow significantly.  
+
+See the section on [Turning Off the Recorder](https://github.com/vasqued2/ha-teamtracker/wiki/Turning-off-the-Recorder-for-Teamtracker-Sensors) to change the default functionality.
