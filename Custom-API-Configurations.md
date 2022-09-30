@@ -1,3 +1,12 @@
+**Determining the correct values for `sport_path` and `league_path` when setting up custom API configurations:**
+
+Although it may be outdated, the simplest way to determine valid values for `sport_path` and `league_path` to is to:
+1. Visit the [ESPN API Explorer](http://www.espn.com/apis/devcenter/io-docs.html) page.
+2. Click on the _Score and Schedules API_ section to expand it.
+3. Select the desired `sportName `from the first drop down.  Use this value in all lower case as your `sport_path`.
+4. Select the desired `leagueName `from the second drop down. Use this value in all lower case as your `league_path`.
+
+
 **The following custom API configurations are confirmed to have worked:**
 
 Fifa Friendlies
