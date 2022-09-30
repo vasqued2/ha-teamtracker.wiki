@@ -10,7 +10,7 @@ See the [unavailable Troubleshooting](https://github.com/vasqued2/ha-teamtracker
 
 It might, but I haven't tested them to confirm.
 
-The integration supports games between two competitors. As long as an ESPN API exists, it should be possible to set up a Custom API configuration to call it. If so, please update the Wiki with the information.
+The integration supports games between two competitors. As long as an ESPN API exists, it should be possible to set up a Custom API configuration to call it. If so, please update the [Custom API Configuration](https://github.com/vasqued2/ha-teamtracker/wiki/Custom-API-Configurations) portion of the Wiki with the information.
 
 There may be sport-specific variances that cause it to fail.  If you run into problems, please report them in the Issues section.
 
