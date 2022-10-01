@@ -11,9 +11,10 @@ The state can be NOT_FOUND for multiple reasons.  You can use a combination of t
 | 6 | API Error | Rare | Your internet or the API is down | Check  your internet connection and then wait until the API comes back up |
 
 **Diagnostic Steps**
-* The `api_message` is "No data for competitor ({`team_abbr`}) from {`date-time-1`} through {`date-time-2`}"
-  * If there are no games scheduled between {`date-time-1`} and {`date-time-2`}, you are Scenario 1.  Wait.
-  * If there are games scheduled between the dates, you are Scenario 2 or 3.  Determine the correct team abbreviation and/or conference ID to use.  To help troubleshoot further, you can turn on DEBUG logging, inspect the logs to see what API is being used, and inspect the payload returned by it.
-* The `api_message` is "API did not return any data".  There is a warning message in the log files starting with "API did not return any data..."  This warning message will contain the full URL of the API being used.
+* If the `api_message` is "No game scheduled..."
+  * The API is working and returned data.  The dates in the message indicate the date range for which schedule data is being returned by the API.  The dates and times are UTC, not local.
+  * If there are no games scheduled in the date range, you are Scenario 1.  Wait for the API to load more games.
+  * If there are games scheduled in the date range, you are Scenario 2 or 3.  Determine the correct team abbreviation and/or conference ID to use.  To help troubleshoot further, you can [turn on DEBUG logging](https://github.com/vasqued2/ha-teamtracker/wiki/Turning-on-DEBUG-level-logging), inspect the logs to determine the specific API that is being used, and inspect the payload returned by it.
+* If the `api_message` is "API error, not data returned".  There should be a warning message in the log files starting with "API did not return any data..."  This warning message will contain the full URL of the API being used.
   * If the API has "league_not_found" in it, you are Scenario 4.  Correct the league ID in the YAML.
-  * If the API is something else, you are Scenario 5 or 6. Test the API directly in an browser to troubleshoot further.
+  * If the API is something else, you are Scenario 5 or 6. Test the API directly in a browser to troubleshoot further.
