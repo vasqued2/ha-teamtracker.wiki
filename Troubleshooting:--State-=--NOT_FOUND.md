@@ -1,4 +1,4 @@
-The state can be NOT_FOUND for multiple reasons.  You can use a combination of the api_message attribute on the sensor, your knowledge of the upcoming schedule, and messages in the Home Assistant logs to diagnose the root cause and determine what action to take.
+The state can be NOT_FOUND for multiple reasons.  You can use a combination of the `api_message` attribute on the sensor, your knowledge of the upcoming schedule, and entries in the Home Assistant logs to diagnose the root cause and determine what action to take.
 
 
 | | Scenario | Frequency | Explanation | Corrective Action |
