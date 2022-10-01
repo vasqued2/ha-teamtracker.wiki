@@ -14,6 +14,6 @@ The state can be NOT_FOUND for multiple reasons.  You can use a combination of t
 * The `api_message` is "No data for competitor ({`team_abbr`}) from {`date-time-1`} through {`date-time-2`}"
   * If there are no games scheduled between {`date-time-1`} and {`date-time-2`}, you are Scenario 1.  Wait.
   * If there are games scheduled between the dates, you are Scenario 2 or 3.  Determine the correct team abbreviation and/or conference ID to use.  To help troubleshoot further, you can turn on DEBUG logging, inspect the logs to see what API is being used, and inspect the payload returned by it.
-* The `api_message` is "API did not return any data".  There is a warning message in the log files starting with "API did not return any data"
+* The `api_message` is "API did not return any data".  There is a warning message in the log files starting with "API did not return any data..."  This warning message will contain the full URL of the API being used.
   * If the API has "league_not_found" in it, you are Scenario 4.  Correct the league ID in the YAML.
   * If the API is something else, you are Scenario 5 or 6. Test the API directly in an browser to troubleshoot further.
