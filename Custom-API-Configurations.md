@@ -24,7 +24,7 @@ Champions League
 # Custom Integration - 
   - platform: teamtracker
     league_id: XXX
-    team_id: USA
+    team_id: BAR
     sport_path: soccer
     league_path:  uefa.champions
     name: test_tt_all_test20
