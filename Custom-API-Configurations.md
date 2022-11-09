@@ -1,5 +1,7 @@
 Custom API Configurations allow you to set up APIs for teams that play in leagues that are not natively supported by the Team Tracker integration.  This is particularly useful for soccer, where ESPN has APIs that support over 100 international leagues.
 
+Set ``league_id to `XXX` to indicate you are setting up a Custom API Configuration.  You can set up a Custom API Configuration with the API or YAML.
+
 The instructions below give more information on how to set up Custom API Configuration.
 
 **Determining the correct values for `sport_path` and `league_path` when setting up custom API configurations:**
