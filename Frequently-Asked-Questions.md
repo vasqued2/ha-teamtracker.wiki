@@ -16,9 +16,9 @@ There may be sport-specific variances that cause it to fail.  If you run into pr
 
 **Does the sensor support sports such as tennis, golf, MMA, racing, etc?**
 
-Not at this time.
+Support of these sports is in beta.
 
-The integration supports games between two competitors.  Events with multiple competitors (i.e. golf, racing) or involving multiple competitions (i.e. tennis tournaments, MMA events) are not supported at this time.
+The integration supports games between two competitors.  Events with multiple competitors (i.e. golf, racing) or involving multiple competitions (i.e. tennis tournaments, MMA events) are not officially supported at this time.
 
 **Why is my homeassistant_v2.db file growing since I started using the teamtracker integration?**
 
