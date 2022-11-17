@@ -5,7 +5,7 @@ To set up a Custom API configuration, you must
 2. Set the `sport_path` to the desired value.
 3. Set the `league_path` to the desired value.
 
-You can set up a Custom API Configuration with the API or YAML.
+You can set up a Custom API Configuration with the GUI or YAML.
 
 The instructions below give more information on how to determine the values to use for `sport_path` and `league_path`.
 
