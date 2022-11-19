@@ -28,5 +28,15 @@ Fifa Friendlies
     team_id: USA
     sport_path: soccer
     league_path:  fifa.friendly
-    name: test_tt_all_test19
+    name: tt_fifa
+```
+Australian Rules Football
+```
+# Custom Integration - 
+  - platform: teamtracker
+    league_id: XXX
+    team_id: SYD
+    sport_path: australian-football
+    league_path:  afl
+    name: tt_afl
 ```
