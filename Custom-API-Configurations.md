@@ -9,7 +9,7 @@ You can set up a Custom API Configuration with the GUI or YAML.
 
 The instructions below give more information on how to determine the values to use for `sport_path` and `league_path`.
 
-**Determining the correct values for `sport_path` and `league_path` when setting up custom API configurations:**
+**Using an ESPN web page to determine the correct values for `sport_path` and `league_path` when setting up custom API configurations:**
 
 Although it may be outdated, the simplest way to determine valid values for `sport_path` and `league_path` to is to:
 1. Visit the [ESPN API Explorer](http://www.espn.com/apis/devcenter/io-docs.html) page.
@@ -17,6 +17,12 @@ Although it may be outdated, the simplest way to determine valid values for `spo
 3. Select the desired `sportName `from the first drop down.  Use this value in all lower case as your `sport_path`.
 4. Select the desired `leagueName `from the second drop down. Use this value in all lower case as your `league_path`.
 
+
+**Using ESPN APIs to determine the correct values for `sport_path` and `league_path` when setting up custom API configurations:**
+
+Using this method appears to pull in newly supported sports and leagues beyond those listed at the site above.
+1. [This API](http://sports.core.api.espn.com/v2/sports) will return JSON containing the URLs for all of the sports for which ESPN has APIs.  
+2. Use the URL for your desired sport to return JSON containing a separate URL for for each supported league in that sport.  You can use this URL to determine the `sport_path` and `league_path`.  You can also use this URL to continue to get more URLs that provide more info about the league, including the names of the teams in the leagues.
 
 **The following custom API configurations are confirmed to have worked:**
 
