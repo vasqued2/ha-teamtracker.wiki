@@ -1,3 +1,7 @@
+**Is there a more detailed set up guide?**
+
+[Danny](https://smarthomepursuits.com/author/nichewolf22/) at [Smart Home Pursuits](https://smarthomepursuits.com/) has written a [great guide providing step-by-step instructions](https://smarthomepursuits.com/teamtracker-integration-home-assistant-real-time-sports-scores/) for setting up a TeamTracker sensor including how to pull in information on upcoming games beyond what is available via the ESPN API from Google Calendar.
+
 **Why is the state of the sensor NOT_FOUND?**
 
 See the [NOT_FOUND Troubleshooting](https://github.com/vasqued2/ha-teamtracker/wiki/Troubleshooting:--State-=--NOT_FOUND) section of the Wiki
