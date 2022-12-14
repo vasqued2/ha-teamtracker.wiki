@@ -2,6 +2,12 @@
 
 [Danny](https://smarthomepursuits.com/author/nichewolf22/) at [Smart Home Pursuits](https://smarthomepursuits.com/) has written a [great guide providing step-by-step instructions](https://smarthomepursuits.com/teamtracker-integration-home-assistant-real-time-sports-scores/) for setting up a TeamTracker sensor including how to pull in information on upcoming games beyond what is available via the ESPN API from Google Calendar.
 
+And [here's another one](https://smarthomescene.com/guides/how-to-track-your-favorite-sports-team-in-home-assistant/) by SHS at [Smart Home Scenes](https://smarthomescene.com/).  It goes into more detail on Custom API Configurations and how to exclude your sensors from the Recorder to keep your database size under control.
+
+**Will you add support for my favorite soccer team/league?**
+
+Chances are it is already supported, just not natively.  ESPN has APIs for hundreds of soccer leagues.  I have chosen to support only the top leagues natively.  The rest can be added using a [Custom API Configuration](https://github.com/vasqued2/ha-teamtracker/wiki/Custom-API-Configurations).  There are just too many leagues.  Their abbreviations vary by language and they overlap with each other as well as league abbreviations in other sports.  Including the top leagues natively and allowing anyone to add whatever other ones they want to via a configuration seemed like the best way to handle all of the variations.
+
 **Why is the state of the sensor NOT_FOUND?**
 
 See the [NOT_FOUND Troubleshooting](https://github.com/vasqued2/ha-teamtracker/wiki/Troubleshooting:--State-=--NOT_FOUND) section of the Wiki
@@ -28,4 +34,10 @@ The integration supports games between two competitors.  Events with multiple co
 
 By default, Home Assistant saves the prior states of sensors for 10 days.  Because the team_tracker sensor updates every 10 seconds while a game in going on, all of these updates are saved.  This can cause the database to grow significantly.  
 
-See the section on [Turning Off the Recorder](https://github.com/vasqued2/ha-teamtracker/wiki/Turning-off-the-Recorder-for-Teamtracker-Sensors) to change the default functionality.
+See the section on [Turninng Off the Recorder](https://github.com/vasqued2/ha-teamtracker/wiki/Turning-off-the-Recorder-for-Teamtracker-Sensors) to change the default functionality.
+
+**Where can I go if I need help?**
+
+[This thread](https://community.home-assistant.io/t/real-time-sports-scores-w-teamtracker-and-teamtracker-card-beta/456923) on the Home Assistant Community Forums has a number of people who can help you if you have questions.  I check in pretty regularly.
+
+I am also on [r/homeassistant](https://www.reddit.com/r/homeassistant/) on Reddit and a member of the [Home Assistant group](https://www.facebook.com/groups/HomeAssistant) on Facebook.  You can also open up an [issue](https://github.com/vasqued2/ha-teamtracker/issues) or [start a discussion](https://github.com/vasqued2/ha-teamtracker/discussions) and I will eventually see it, but the other places have a better chance of getting additional eyes on it and a quicker response.
