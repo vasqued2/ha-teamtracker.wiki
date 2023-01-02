@@ -12,6 +12,8 @@ Chances are it is already supported, just not natively.  ESPN has APIs for hundr
 
 Cricket is supported, however due to the way the ESPN API behaves, there are meaningful differences from most other sports:
 
+* League IDs can change from one year to another and so you will likely need to set up a new sensor each year.
+* Just because a league ID works on [https://www.espncricinfo.com/](https://www.espncricinfo.com/) does not mean ESPN has an API to support it.
 * The ESPN API for cricket does not allow multiple days to be requested at once, therefore games will show up as `NOT_FOUND` until less than 24 hours before they start. If ESPN ever supports multiple dates in a single call, the sensor will automatically pull them in.  _DO NOT REPORT A DEFECT OR ASSUME YOU SET THE SENSOR UP INCORRECTLY UNLESS [https://www.espncricinfo.com/](https://www.espncricinfo.com/) SHOWS THE GAME IN PROGRESS AND YOU ARE STILL GETTING_ `NOT_FOUND`.
 * Like soccer, teams can play in multiple "leagues" and a sensor will need to be set up for each one of them to track all of the games.
 * League IDs are unique numerical values that come from [https://www.espncricinfo.com/](https://www.espncricinfo.com/)
