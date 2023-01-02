@@ -19,7 +19,7 @@ Cricket is supported, however due to the way the ESPN API behaves, there are mea
 * League IDs are unique numerical values that come from [https://www.espncricinfo.com/](https://www.espncricinfo.com/)
 * There is no native support for any cricket leagues. You have to set up a Custom API Configuration.
 
-For more information and an example, see [this Wike entry](https://github.com/vasqued2/ha-teamtracker/wiki/Setting-up-a-Sensor-for-Cricket) specific to cricket.
+For more information and an example, see [this Wiki entry](https://github.com/vasqued2/ha-teamtracker/wiki/Setting-up-a-Sensor-for-Cricket) specific to cricket.
 
 **Why is the state of the sensor NOT_FOUND?**
 
