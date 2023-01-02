@@ -11,10 +11,11 @@ Chances are it is already supported, just not natively.  ESPN has APIs for hundr
 **What about cricket?**
 
 Cricket is supported, however due to the way the ESPN API behaves, there are meaningful differences from most other sports:
-- The ESPN API for cricket does not allow multiple days to be requested at once, therefore games will not be found until less than 24 hours before they start.  If ESPN ever supports multiple dates in a single call, the sensor will automatically pull them in.
-- Like soccer, teams can play in multiple "leagues" and a sensor will need to be set up for each one of them to track all of the games.
-- League IDs are unique numerical values that come from [https://www.espncricinfo.com/](https://www.espncricinfo.com/)
-- There are no native support for any cricket leagues.  You have to set up a Custom API Configuration.
+
+* The ESPN API for cricket does not allow multiple days to be requested at once, therefore games will show up as `NOT_FOUND` until less than 24 hours before they start. If ESPN ever supports multiple dates in a single call, the sensor will automatically pull them in.  _DO NOT REPORT A DEFECT OR ASSUME YOU SET THE SENSOR UP INCORRECTLY UNLESS [https://www.espncricinfo.com/](https://www.espncricinfo.com/) SHOWS THE GAME IN PROGRESS AND YOU ARE STILL GETTING_ `NOT_FOUND`.
+* Like soccer, teams can play in multiple "leagues" and a sensor will need to be set up for each one of them to track all of the games.
+* League IDs are unique numerical values that come from [https://www.espncricinfo.com/](https://www.espncricinfo.com/)
+* There is no native support for any cricket leagues. You have to set up a Custom API Configuration.
 
 For more information and an example, see [this Wike entry](https://github.com/vasqued2/ha-teamtracker/wiki/Setting-up-a-Sensor-for-Cricket) specific to cricket.
 
