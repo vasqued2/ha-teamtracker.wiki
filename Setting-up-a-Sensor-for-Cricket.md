@@ -16,10 +16,10 @@ Here is sample YAML that creates a sensor using a Custom API Configuration for t
     name: hobart_hurricanes
 ```
 You can get the values for the league_path and team_id from [https://www.espncricinfo.com/](https://www.espncricinfo.com/) with the following steps:
-1.  Once at [https://www.espncricinfo.com/](https://www.espncricinfo.com/), Navigate to the the summary page of a game involving the team you want to track in the league you want to track.
-2.  For the example above, I used:  [https://www.espncricinfo.com/series/big-bash-league-2022-23-1324623/hobart-hurricanes-vs-adelaide-strikers-26th-match-1324649/live-cricket-score](https://www.espncricinfo.com/series/big-bash-league-2022-23-1324623/hobart-hurricanes-vs-adelaide-strikers-26th-match-1324649/live-cricket-score)
-3.  The number for the league_path comes from the URL (1324623)
-4.  The team_id is the short name used by ESPN to identify the team on the page (HH).
-5.  Validate ESPN has a working API for the league by pasting the API URL into your browser and make sure you get a valid response. If your league_path came from [https://www.espncricinfo.com/](https://www.espncricinfo.com/) and you get an error, there is no ESPN API support for your league.
-* Here is a sample URL for the Big Bash league using league_path 1324623 that works:  [https://site.api.espn.com/apis/site/v2/sports/cricket/1324623/scoreboard](https://site.api.espn.com/apis/site/v2/sports/cricket/1324623/scoreboard)
-* Here is a sample URL for the Indian Premier League using league_path 1254058 that does not work:  [https://site.api.espn.com/apis/site/v2/sports/cricket/1254058/scoreboard](https://site.api.espn.com/apis/site/v2/sports/cricket/1254058/scoreboard)
+1. Once at [https://www.espncricinfo.com/](https://www.espncricinfo.com/), Navigate to the the summary page of a game involving the team you want to track in the league you want to track.
+1. For the example above, I used:  [https://www.espncricinfo.com/series/big-bash-league-2022-23-1324623/hobart-hurricanes-vs-adelaide-strikers-26th-match-1324649/live-cricket-score](https://www.espncricinfo.com/series/big-bash-league-2022-23-1324623/hobart-hurricanes-vs-adelaide-strikers-26th-match-1324649/live-cricket-score)
+1. The number for the league_path comes from the URL (1324623)
+1. The team_id is the short name used by ESPN to identify the team on the page (HH).
+1. Validate ESPN has a working API for the league by pasting the API URL into your browser and make sure you get a valid response. If your league_path came from [https://www.espncricinfo.com/](https://www.espncricinfo.com/) and you get an error, there is no ESPN API support for your league.
+> 1. Here is a sample URL for the Big Bash league using league_path 1324623 that works:  [https://site.api.espn.com/apis/site/v2/sports/cricket/1324623/scoreboard](https://site.api.espn.com/apis/site/v2/sports/cricket/1324623/scoreboard)
+> 1. Here is a sample URL for the Indian Premier League using league_path 1254058 that does not work:  [https://site.api.espn.com/apis/site/v2/sports/cricket/1254058/scoreboard](https://site.api.espn.com/apis/site/v2/sports/cricket/1254058/scoreboard)
