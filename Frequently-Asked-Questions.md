@@ -37,9 +37,9 @@ There may be sport-specific variances that cause it to fail.  If you run into pr
 
 **Does the sensor support sports such as tennis, golf, MMA, racing, etc?**
 
-Support of these sports is in beta.
+Yes.  This sensor should support all sports supported by the ESPN scoreboard APIs.
 
-The integration supports games between two competitors.  Events with multiple competitors (i.e. golf, racing) or involving multiple competitions (i.e. tennis tournaments, MMA events) are only in beta at this time.
+There may be sport-specific variances that cause it to fail.  If you run into problems, please report them in the Issues section.
 
 **Why is my homeassistant_v2.db file growing since I started using the teamtracker integration?**
 
