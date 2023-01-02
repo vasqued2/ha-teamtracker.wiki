@@ -8,6 +8,16 @@ And [here's another one](https://smarthomescene.com/guides/how-to-track-your-fav
 
 Chances are it is already supported, just not natively.  ESPN has APIs for hundreds of soccer leagues.  I have chosen to support only the top leagues natively.  The rest can be added using a [Custom API Configuration](https://github.com/vasqued2/ha-teamtracker/wiki/Custom-API-Configurations).  There are just too many leagues.  Their abbreviations vary by language and they overlap with each other as well as league abbreviations in other sports.  Including the top leagues natively and allowing anyone to add whatever other ones they want to via a configuration seemed like the best way to handle all of the variations.
 
+**What about cricket?**
+
+Cricket is supported, however due to the way the ESPN API behaves, there are meaningful differences from most other sports:
+- The ESPN API for cricket does not allow multiple days to be requested at once, therefore games will not be found until less than 24 hours before they start.  If ESPN ever supports multiple dates in a single call, the sensor will automatically pull them in.
+- Like soccer, teams can play in multiple "leagues" and a sensor will need to be set up for each one of them to track all of the games.
+- League IDs are unique numerical values that come from [https://www.espncricinfo.com/](https://www.espncricinfo.com/)
+- There are no native support for any cricket leagues.  You have to set up a Custom API Configuration.
+
+For more information.  See this Wiki entry specific to cricket.
+
 **Why is the state of the sensor NOT_FOUND?**
 
 See the [NOT_FOUND Troubleshooting](https://github.com/vasqued2/ha-teamtracker/wiki/Troubleshooting:--State-=--NOT_FOUND) section of the Wiki
