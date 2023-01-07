@@ -16,10 +16,19 @@ Cricket is supported, however due to the way the ESPN API behaves, there are mea
 * Just because a league ID works on [https://www.espncricinfo.com/](https://www.espncricinfo.com/) does not mean ESPN has an API to support it.
 * The ESPN API for cricket does not allow multiple days to be requested at once, therefore games will show up as `NOT_FOUND` until less than 24 hours before they start. If ESPN ever supports multiple dates in a single call, the sensor will automatically pull them in.  _DO NOT REPORT A DEFECT OR ASSUME YOU SET THE SENSOR UP INCORRECTLY UNLESS [https://www.espncricinfo.com/](https://www.espncricinfo.com/) SHOWS THE GAME IN PROGRESS AND YOU ARE STILL GETTING_ `NOT_FOUND`.
 * Like soccer, teams can play in multiple "leagues" and a sensor will need to be set up for each one of them to track all of the games.
-* League IDs are unique numerical values that come from [https://www.espncricinfo.com/](https://www.espncricinfo.com/)
-* There is no native support for any cricket leagues. You have to set up a Custom API Configuration.
+*Due to the ever-changing nature of the league IDs, there is no native support for any cricket leagues. You have to set up a Custom API Configuration.
 
 For more information and an example, see [this Wiki entry](https://github.com/vasqued2/ha-teamtracker/wiki/Setting-up-a-Sensor-for-Cricket) specific to cricket.
+
+**My team plays in multiple leagues, is there a way to set up a single sensor for all of their games?**
+
+No.  
+
+For some sports - soccer is one of them - teams play in multiples leagues.  For example, Barcalona plays in La Liga, the Champions League, and friendlies.  Cricket is another example.  You have to set up a separate sensor for each league.
+
+You can use a combination of the Vertical Stack and Conditional Cards to only display cards that have a state of PRE, IN, or POST.  This will prevent your Dashboard from being filled up with a bunch of NOT_FOUND cards.
+
+See Using Conditional Cards to Hide NOT_FOUND Status in the Wiki for an example.
 
 **Why is the state of the sensor NOT_FOUND?**
 
