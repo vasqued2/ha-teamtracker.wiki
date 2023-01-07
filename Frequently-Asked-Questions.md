@@ -28,7 +28,7 @@ For some sports - soccer is one of them - teams play in multiples leagues.  For 
 
 You can use a combination of the Vertical Stack and Conditional Cards to only display cards that have a state of PRE, IN, or POST.  This will prevent your Dashboard from being filled up with a bunch of NOT_FOUND cards.
 
-See Using Conditional Cards to Hide NOT_FOUND Status in the Wiki for an example.
+See [Using Conditional Cards to Hide NOT_FOUND Status](https://github.com/vasqued2/ha-teamtracker/wiki/Using-Conditional-Cards-to-Hide-NOT_FOUND-Status) in the Wiki for an example.
 
 **Why is the state of the sensor NOT_FOUND?**
 
