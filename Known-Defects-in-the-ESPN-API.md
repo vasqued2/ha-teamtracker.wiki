@@ -7,8 +7,8 @@ The following defects in the ESPN API are known:
 | `timeouts` not updated for NCAAF games | ESPN always reports that each team has 3 timeouts for NCAAF games.  This information is not updated throughout the game.  | The sensor will always report `team_timeouts` and `opponent_timeouts` as being 3.  If desired, timeout information can be hidden in the ha-teamtracker-card by including `show_timeouts: False` in the card definition. |
 | `win_probability` and `timeouts` not returned for basketball games | The API does not return `win_probability` or `timeout` information for basketball games. | `win_probability` and `timeouts` has a value of `null` and are not displayed on the card |
 | Tennis API behaves inconsistently  | The tennis API behaves extremely inconsistently across matches and devices/locations.  | There is often a significant delay in status updates, both during and after matches. At other times it works fine.  These variations have been observed even for different matches in the same tournament. The API also does not consistently translate into some languages supported by the other APIs, and even returns different results from different devices/locations when passed the same paraments. |
-
-The following functionality generally works, however there have been instances where it does not.
+| NASCAR does not populate until after qualifying is complete | The NASCAR API does not return competitor information until after event qualifying is completed | The sensor will return a state of NOT_FOUND until qualifying is completed and the field is set.  This means you generally will get a status of `NOT_FOUND` until less than 24 hours before the start of the race. |
+| Cricket API Limitations | There are a number of limitations in the cricket API | See [this](https://github.com/vasqued2/ha-teamtracker/wiki/Setting-up-a-Sensor-for-Cricket) wiki entry for details. |
 
 | Defect | Description | Manifestation |
 | --- | --- | --- |
