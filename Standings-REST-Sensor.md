@@ -21,24 +21,36 @@ How to replace the values in the template:
 > * `1` - Varies based on league
 > * `2` - Varies based on league
 > * `3` - Varies based on league
-* `{STANDINGS_LEVEL}` - The number of the level of standings to return
-> * `0` - Returns one set of standings, top to bottom standings for all teams in the league
-> * `1` - Returns multiple sets of sub-standings going one level down (i.e. Conference level)
-> * `2` - Returns multiple sets of sub-standings going two levels down (i.e. Division level)
-* `{JSON_PATH}` - The JSON path to the standings.  Varies based on {STANDINGS_LEVEL}
-> * If the `{STANDINGS_LEVEL}` is 0, use the value `$`
-> * If the `{STANDINGS_LEVEL}` is 1, the the value `$['children'][x]`,where x is the index to the standings you want to use.
-> * If the `{STANDINGS_LEVEL}` is 2, the the value `$['children'][x]['children'][y]`,where x and y are the indices to the standings you want to use.
+* `{STANDINGS_LEVEL}` - Indicates the level of standings to return when in addition to league standings, there may also be Conference, Division, and other levels of standings.  Values and meaning vary by league.
+> * To return a single top to bottom list of standings for all teams in the league, you will generally use a value of `0` or `1`
+> * To return multiple sets of sub-standings going one level down (i.e. Conference level), you will generally use a value of `1` or `2`
+> * To return multiple sets of sub-standings going two levels down (i.e. Division level), you will generally use a value of `2` or `3`
+* `{JSON_PATH}` - The JSON path to the standings.  Varies based on league and {STANDINGS_LEVEL}
+> * If the `{STANDINGS_LEVEL}` is 0, use the value may be `$`
+> * If the `{STANDINGS_LEVEL}` is 0 or 1, the the value may be `$['children'][x]`,where x is the index to the standings you want to use.
+> * If the `{STANDINGS_LEVEL}` is 1 or 2, the the value may be `$['children'][x]['children'][y]`,where x and y are the indices to the standings you want to use.
 
+_Because of variances between leagues, you must inspect the JSON returned by the API to determine the correct values to use._
 
-Working example
+**Working example - EPL Standings**
+```
+  - platform: rest
+    name: EPL Standings
+    scan_interval: 3600
+    resource: https://site.web.api.espn.com/apis/v2/sports/soccer/eng.1/standings?type=0&level=0
+    value_template: "{{ now() }}"
+    json_attributes_path: "$['children'][0]['standings']"
+    json_attributes:
+      - entries
+```
+**Working Example - NHL Metro Div Standings**
 ```
   - platform: rest
     name: NHL Standings
     scan_interval: 3600
-    resource: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?type=0&level=2
+    resource: https://site.web.api.espn.com/apis/v2/sports/hockey/nhl/standings?type=0&level=3
     value_template: "{{ now() }}"
-    json_attributes_path: "$['children'][0]['standings']"
+    json_attributes_path: "$['children'][0]['children'][1]['standings']"
     json_attributes:
       - entries
 ```
