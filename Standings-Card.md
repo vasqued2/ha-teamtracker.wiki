@@ -1,5 +1,12 @@
 Once you have a REST sensor set up to return league standings, you can use the [flex-table-card](https://github.com/custom-cards/flex-table-card) to display them on your dashboard.  Because each API returns a different set of stats for each league, you must inspect the JSON returned by the API to determine the indices of the stats you want to display in the table.
 
+**Sample Cards**
+
+![image](https://user-images.githubusercontent.com/17114183/221384611-118079d0-523d-4d7a-8e17-1b1dbe5ff324.png)
+
+![image](https://user-images.githubusercontent.com/17114183/221384694-2511a74f-bf08-41d4-be9c-151c3c8b7f8a.png)
+
+
 
 **Working Example - EPL Standings Card**
 ```
