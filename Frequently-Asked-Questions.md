@@ -40,15 +40,15 @@ See the [unavailable Troubleshooting](https://github.com/vasqued2/ha-teamtracker
 
 **Does the sensor support sports such as rugby and water polo?**
 
-It might, but I haven't tested them to confirm.
+It should, but I haven't tested them to confirm.
 
-The integration supports games between two competitors. As long as an ESPN API exists, it should be possible to set up a Custom API configuration to call it. If so, please update the [Custom API Configuration](https://github.com/vasqued2/ha-teamtracker/wiki/Custom-API-Configurations) portion of the Wiki with the information.
+The integration should support all sports supported by the ESPN scoreboard APIs. As long as an ESPN API exists, it should be possible to set up a Custom API configuration to call it. If so, please update the [Custom API Configuration](https://github.com/vasqued2/ha-teamtracker/wiki/Custom-API-Configurations) portion of the Wiki with the information.
 
 There may be sport-specific variances that cause it to fail.  If you run into problems, please report them in the Issues section.
 
 **Does the sensor support sports such as tennis, golf, MMA, racing, etc?**
 
-Yes.  This sensor should support all sports supported by the ESPN scoreboard APIs.
+Yes.  This sensor should support all sports supported by the ESPN scoreboard APIs, even those with multiple competitors or multiple competitions in a single event.
 
 There may be sport-specific variances that cause it to fail.  If you run into problems, please report them in the Issues section.
 
@@ -57,6 +57,10 @@ There may be sport-specific variances that cause it to fail.  If you run into pr
 By default, Home Assistant saves the prior states of sensors for 10 days.  Because the team_tracker sensor updates every 10 seconds while a game in going on, all of these updates are saved.  This can cause the database to grow significantly.  
 
 See the section on [Turninng Off the Recorder](https://github.com/vasqued2/ha-teamtracker/wiki/Turning-off-the-Recorder-for-Teamtracker-Sensors) to change the default functionality.
+
+**Can I use the TeamTracker sensor and card to display league standings?**
+
+No, however you it is relatively easy to create a REST sensor to pull the league standings and use the flex-table-card to display the standing on your dashboard.  See [this Wiki entry](https://github.com/vasqued2/ha-teamtracker/wiki/Standings-REST-Sensor) for details on how to set up the sensor and [this Wiki entry](https://github.com/vasqued2/ha-teamtracker/wiki/Standings-Card) for details on how to use the flex-table-card to display it on your dashboard.
 
 **Where can I go if I need help?**
 
