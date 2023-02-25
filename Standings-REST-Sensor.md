@@ -26,9 +26,9 @@ How to replace the values in the template:
 > * `1` - Returns multiple sets of sub-standings going one level down (i.e. Conference level)
 > * `2` - Returns multiple sets of sub-standings going two levels down (i.e. Division level)
 * `{JSON_PATH}` - The JSON path to the standings.  Varies based on {STANDINGS_LEVEL}
-> * If the `{STANDINGS_LEVEL}` is 1, use the value `$`
-> * If the `{STANDINGS_LEVEL}` is 2, the the value `$['children'][x]`,where x is the index to the standings you want to use.
-> * If the `{STANDINGS_LEVEL}` is 3, the the value `$['children'][x]['children'][y]`,where x and y are the indices to the standings you want to use.
+> * If the `{STANDINGS_LEVEL}` is 0, use the value `$`
+> * If the `{STANDINGS_LEVEL}` is 1, the the value `$['children'][x]`,where x is the index to the standings you want to use.
+> * If the `{STANDINGS_LEVEL}` is 2, the the value `$['children'][x]['children'][y]`,where x and y are the indices to the standings you want to use.
 
 
 Working example
