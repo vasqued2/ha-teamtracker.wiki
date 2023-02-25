@@ -1,3 +1,6 @@
+Once you have a REST sensor set up to return league standings, you can use the [flex-table-card](https://github.com/custom-cards/flex-table-card) to display them on your dashboard.  Because each API returns a different set of stats for each league, you must inspect the JSON returned by the API to determine the indices of the stats you want to display in the table.
+
+
 Working Example
 ```
 type: custom:flex-table-card
