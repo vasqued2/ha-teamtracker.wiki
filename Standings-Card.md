@@ -1,13 +1,13 @@
 Once you have a REST sensor set up to return league standings, you can use the [flex-table-card](https://github.com/custom-cards/flex-table-card) to display them on your dashboard.  Because each API returns a different set of stats for each league, you must inspect the JSON returned by the API to determine the indices of the stats you want to display in the table.
 
 
-Working Example
+**Working Example - EPL Standings Card**
 ```
 type: custom:flex-table-card
-title: MLS East Standings
+title: EPL Standings
 sort_by: place
 entities:
-  include: sensor.bund_scoreboard2
+  include: sensor.epl_standings
 columns:
   - name: '#'
     id: place
@@ -21,7 +21,7 @@ columns:
   - name: Team
     data: entries
     modify: x.team.name
-  - name: GP
+  - name: G
     data: entries
     modify: x.stats[0].value
     align: center
@@ -43,4 +43,43 @@ columns:
     align: center
 css:
   tbody tr td:nth-child(2): 'width: 10%;'
+```
+
+**Working Example - NHL Metro Div Standings Card**
+```
+type: custom:flex-table-card
+title: NHL Metro Div Standings
+sort_by: place
+entities:
+  include: sensor.nhl_standings
+columns:
+  - name: Logo
+    data: entries
+    modify: '''<img src="'' + x.team.logos[0].href + ''"style="width: 100%">'''
+    align: center
+  - name: Team
+    data: entries
+    modify: x.team.name
+  - name: GP
+    data: entries
+    modify: x.stats[3].value
+    align: center
+  - name: W
+    data: entries
+    modify: x.stats[10].value
+    align: center
+  - name: L
+    data: entries
+    modify: x.stats[4].value
+    align: center
+  - name: OTL
+    data: entries
+    modify: x.stats[0].value
+    align: center
+  - name: Pts
+    data: entries
+    modify: x.stats[6].value
+    align: center
+css:
+  tbody tr td:nth-child(1): 'width: 10%;'
 ```
