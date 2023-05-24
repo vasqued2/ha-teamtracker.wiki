@@ -34,14 +34,14 @@ type: custom:teamtracker-card
 entity: sensor.tt_sensor
 card_mod:
   style: |
-    .timeouts {
-        display: none;
-    }
     .odds {
         display: none;
     }
+    .bar-wrapper {
+        display: none;
+    }
 ```
-* This will hide the timeouts from displaying on the IN card and Odds from displaying on the PRE card
+* This will hide the bottom status bar from displaying on the IN card and Odds from displaying on the PRE card
 
 **Hide full rows on specific cards**
 type: custom:teamtracker-card
