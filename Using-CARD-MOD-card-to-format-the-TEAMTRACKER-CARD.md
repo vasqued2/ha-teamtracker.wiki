@@ -44,9 +44,9 @@ card_mod:
 * This will hide the bottom status bar from displaying on the IN card and Odds from displaying on the PRE card
 
 **Hide full rows on specific cards**
+```
 type: custom:teamtracker-card
 entity: sensor.tt_sensor
-```
 card_mod:
   style: |
     .pre-row2 {
