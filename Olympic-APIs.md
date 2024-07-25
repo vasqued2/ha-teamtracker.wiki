@@ -7,3 +7,4 @@ The following are the known sport and league combinations for Olympic sports:
 * [golf/womens-olympics-golf](https://sports.core.api.espn.com/v2/sports/golf/leagues/womens-olympics-golf)
 * [hockey/mens-olympic-hockey](https://sports.core.api.espn.com/v2/sports/hockey/leagues/mens-olympic-hockey)
 * [hockey/womens-olympic-hockey](https://sports.core.api.espn.com/v2/sports/hockey/leagues/womens-olympic-hockey)
+* [rubgy/282](https://sports.core.api.espn.com/v2/sports/rugby/leagues/282)
