@@ -8,3 +8,5 @@ The following are the known sport and league combinations for Olympic sports:
 * [hockey/mens-olympic-hockey](https://sports.core.api.espn.com/v2/sports/hockey/leagues/mens-olympic-hockey)
 * [hockey/womens-olympic-hockey](https://sports.core.api.espn.com/v2/sports/hockey/leagues/womens-olympic-hockey)
 * [rubgy/282](https://sports.core.api.espn.com/v2/sports/rugby/leagues/282)
+* [soccer.fifa.m.olympics](https://sports.core.api.espn.com/v2/sports/soccer/leagues/fifa.m.olympics)
+* [soccer/fifa.w.olympics](https://sports.core.api.espn.com/v2/sports/soccer/leagues/fifa.w.Olympics)
