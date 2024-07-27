@@ -10,3 +10,6 @@ The following are the known sport and league combinations for Olympic sports:
 * [rubgy/282](https://sports.core.api.espn.com/v2/sports/rugby/leagues/282)
 * [soccer/fifa.olympics](https://sports.core.api.espn.com/v2/sports/soccer/leagues/fifa.olympics)
 * [soccer/fifa.w.olympics](https://sports.core.api.espn.com/v2/sports/soccer/leagues/fifa.w.Olympics)
+* [tennis/atp](https://sports.core.api.espn.com/v2/sports/tennis/leagues/atp)
+* [tennis/wta](https://sports.core.api.espn.com/v2/sports/tennis/leagues/wta)
+
