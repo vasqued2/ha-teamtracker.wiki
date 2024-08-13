@@ -54,3 +54,19 @@ card_mod:
     }
 ```
 * This will hide the second row on the PRE card (which shows the Venue)
+
+**Replace a specific component with another sensor attribute**
+```
+type: custom:teamtracker-card
+entity: sensor.tt_sensor
+card_mod:
+  style: |
+    .odds {
+        visibility: hidden;
+    }
+    .odds::after {
+        visibility: visible;
+        content: "{{ state_attr('sensor.tt_sensor', 'league') }}";
+    }
+```
+* This will replace the odds attribute on the card with the 'league'
