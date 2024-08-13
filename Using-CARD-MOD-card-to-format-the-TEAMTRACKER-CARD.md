@@ -69,4 +69,4 @@ card_mod:
         content: "{{ state_attr('sensor.tt_sensor', 'league') }}";
     }
 ```
-* This will replace the odds attribute on the card with the 'league'
+* This will replace the odds attribute on the card with the league attribute.
