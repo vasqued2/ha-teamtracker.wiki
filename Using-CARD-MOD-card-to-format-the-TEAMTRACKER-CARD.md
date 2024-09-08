@@ -70,3 +70,15 @@ card_mod:
     }
 ```
 * This will replace the odds attribute on the card with the league attribute.
+
+**Disable action on single or double-click events**
+```
+type: custom:teamtracker-card
+entity: sensor.tt_sensor
+card_mod:
+  style: |
+    ha-card {
+      pointer-events: none;
+    }
+```
+* This will disable URLs and more-info from displaying on single and double-click events.
