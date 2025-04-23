@@ -1,4 +1,4 @@
-There are two ESPN APIs for rugby. One with a `sport_path` of "rubgy-league" and one with a `sport_path` of "rugby"
+There are two ESPN APIs for rugby. One with a `sport_path` of "rugby-league" and one with a `sport_path` of "rugby"
 
 Below are the `sport_path` and `league_path` values for the supported rugby leagues and tournaments.
 
