@@ -26,3 +26,33 @@ The following values are valid for `league_path` when the `sport_path` is `rugby
 | 289237 | Women's Rugby World Cup |
 | 289262 | Major League Rugby |
 | 289234 | International Test Match |
+
+
+Sorted
+
+| League / Tournament | league_path |
+| --- | --- |
+| 2020 Tri Nations | 289274 |
+| Anglo-Welsh Cup | 236461 |
+| British and Irish Lions Tour | 268565 |
+| Currie Cup | 270555 |
+| European Rugby Challenge Cup | 272073 |
+| European Rugby Champions Cup | 271937 |
+| French Top 14 | 270559 |
+| International Test Match | 289234 |
+| Major League Rugby | 289262 |
+| Mitre 10 Cup | 270563 |
+| Olympic Men's 7s | 282 |
+| Olympic Women's Rugby Sevens | 283 |
+| Premiership Rugby | 267979 |
+| Rugby World Cup | 164205 |
+| Six Nations | 180659 |
+| Super Rugby Aotearoa | 289271 |
+| Super Rugby AU | 289272 |
+| Super Rugby Pacific | 242041 |
+| Super Rugby Trans-Tasman | 289277 |
+| The Rugby Championship | 244293 |
+| United Rugby Championship | 270557 |
+| URBA Primera A | 2009 |
+| URBA Top 12 | 289279 |
+| Women's Rugby World Cup | 289237 |
