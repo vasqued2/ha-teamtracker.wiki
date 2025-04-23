@@ -17,12 +17,12 @@ The following values are valid for `league_path` when the `sport_path` is `rugby
 | 289272 | Super Rugby AU |
 | 289277 | Super Rugby Trans-Tasman |
 | 289279 | URBA Top 12 |
-| 270555 |   |
-| 270563 |   |
-| 236461 |   |
-| 289274 |   |
-| 282 |   |
-| 283 |   |
-| 289237 |   |
-| 289262 |   |
-| 289234 |   |
+| 270555 | Currie Cup |
+| 270563 | Mitre 10 Cup |
+| 236461 | Anglo-Welsh Cup |
+| 289274 | 2020 Tri Nations |
+| 282 | Olympic Men's 7s |
+| 283 | Olympic Women's Rugby Sevens |
+| 289237 | Women's Rugby World Cup |
+| 289262 | Major League Rugby |
+| 289234 | International Test Match |
