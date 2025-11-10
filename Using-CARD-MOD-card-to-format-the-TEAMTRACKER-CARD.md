@@ -1,5 +1,7 @@
 The way the [ha-teamtracker-card](https://github.com/vasqued2/ha-teamtracker-card) is displayed can be altered using the [lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod) card.
 
+A list of all of the styles that can be overwritten are in [styles.js](https://github.com/vasqued2/ha-teamtracker-card/blob/main/src/styles.js).
+
 Examples include the following:
 
 **Change the size of the card**
