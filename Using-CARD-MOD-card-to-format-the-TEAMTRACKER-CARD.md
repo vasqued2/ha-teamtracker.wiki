@@ -2,7 +2,7 @@ The way the [ha-teamtracker-card](https://github.com/vasqued2/ha-teamtracker-car
 
 A list of all of the styles that can be overwritten are in [styles.js](https://github.com/vasqued2/ha-teamtracker-card/blob/main/src/styles.js).
 
-[This Wiki Entry](https://github.com/vasqued2/ha-teamtracker/wiki/Styles-Names-for-Card%E2%80%90Mod-Customizations) labels each style on the cards.
+[This Wiki Entry](https://github.com/vasqued2/ha-teamtracker/wiki/Styles-Names-for-Card%E2%80%90Mod-Customizations) provides the style name for each element on the cards.
 
 Examples include the following:
 
