@@ -8,6 +8,8 @@ The overrides key off of `sport_path`,`league_path` and `team_id`. The example b
 
 To force a reload once the `teamtracker_overrides.json` file has been updated, run the `Teamtracker Reload File Overrides` Action for any TeamTracker sensor. Restarting Home Assistant will also reload the file. The overrides are universal and will be applied to all TeamTracker sensors the next time they call the API. If there are errors in the override file, they will be noted in the system log and the file will be ignored.
 
+If you create an override file for a league or team, **_please consider contributing it to the community_**. Open an [Issue](https://github.com/vasqued2/ha-teamtracker/issues) and attach the file. All contributions benefiting the community will be merged into the default override file and included in a future release.
+
 **Sample File: `teamtracker_overrides.json`**
 ```
 {
