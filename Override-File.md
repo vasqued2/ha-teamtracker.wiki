@@ -6,6 +6,8 @@ The file allows you to override the values of many league and team attributes.
 
 The overrides key off of `sport_path`,`league_path` and `team_id`. The example below shows all of the attributes that may be overwritten. Only attributes in the file will be overwritten. Any attributes not in the file will use the default values provided by the API or provided by the default override file in `teamtracker/overrides/defaults.json`.
 
+If the override contains the substring `{attribute_name}`, the value of the specified attribute will be inserted.
+
 To force a reload once the `teamtracker_overrides.json` file has been updated, run the `Teamtracker Reload File Overrides` Action for any TeamTracker sensor. Restarting Home Assistant will also reload the file. The overrides are universal and will be applied to all TeamTracker sensors the next time they call the API. If there are errors in the override file, they will be noted in the system log and the file will be ignored.
 
 If you create an override file for a league or team, **_please consider contributing it to the community_**. Open an [Issue](https://github.com/vasqued2/ha-teamtracker/issues) and attach the file. All contributions benefiting the community will be merged into the default override file and included in a future release.
@@ -17,6 +19,7 @@ If you create an override file for a league or team, **_please consider contribu
     "{league_path}": {
       "league_name": "Sample League",
       "league_logo": "/local/icons/localLogo.png",
+      "event_url": "https://sampleEvent.com/{event_id}",
       "public_key": "url key",
       "client_code": "url code",
       "teams": {
